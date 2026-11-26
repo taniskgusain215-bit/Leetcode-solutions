@@ -36,6 +36,7 @@ Leetcode solutions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Stack
 |  |
 | ------- |
@@ -61,4 +62,12 @@ Leetcode solutions
 |  |
 | ------- |
 | [1472-design-browser-history](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/1472-design-browser-history) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
