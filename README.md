@@ -53,6 +53,7 @@ Leetcode solutions
 ## Design
 |  |
 | ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1472-design-browser-history](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/1472-design-browser-history) |
 ## Doubly-Linked List
 |  |
@@ -61,6 +62,7 @@ Leetcode solutions
 ## Data Stream
 |  |
 | ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1472-design-browser-history](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/1472-design-browser-history) |
 ## Hash Table
 |  |
@@ -70,4 +72,20 @@ Leetcode solutions
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0242-valid-anagram) |
+## Tree
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Binary Tree
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/taniskgusain215-bit/Leetcode-solutions/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
